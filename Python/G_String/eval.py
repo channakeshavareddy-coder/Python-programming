@@ -1,0 +1,6 @@
+a = eval('False')
+print(bool(a))
+b = eval('4+5')
+print(b)
+c = eval('[1,2,3,4,5,6]')
+print(c)
