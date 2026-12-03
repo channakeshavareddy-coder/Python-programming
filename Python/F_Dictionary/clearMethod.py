@@ -5,4 +5,4 @@ dictionary = {
             }
 print(dictionary)
 dictionary.clear()
-print("clear makes empty dictionary : ",dictionary)
+print("clear method makes Original dictionary as empty: ",dictionary)
