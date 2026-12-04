@@ -1,7 +1,8 @@
 def login(user_name, password):
     print("Login Successful")
-result = login('Channakeshavareddy G N', 'Channa@123')
-print(result)
+    print(f"Welcome to Home Page, {user_name}")
+login('Channakeshavareddy G N', 'Channa@123')
+
 
 
 #login('channa') TypeError: login() missing 1 required positional argument: 'password'
