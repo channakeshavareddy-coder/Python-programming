@@ -140,9 +140,11 @@ Python/
 │                       |                       ├── isspace().py
 │                       |                       └── istitle().py
 │                       |
-|                       └──────────── Formatting Methods/
-│                                               ├── fstring().py
-│                                               └── format().py
+|                       ├─────────── Formatting Methods/
+│                       |                       ├── fstring().py
+│                       |                       └── format().py
+│                       |
+|                       ├─────────── String Slicing/
 │
 ├── .gitignore
 └── README.md
