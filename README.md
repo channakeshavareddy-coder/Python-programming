@@ -96,6 +96,53 @@ Python/
 │
 ├── String/
 │      ├── String.py
+│      ├── empty_string.py
+│      └────────── Built in String Methods/
+|                       |
+|                       ├─────────── Case Conversion Methods/
+│                       |                       |
+│                       |                       ├── upper().py
+│                       |                       ├── lower().py
+│                       |                       ├── capitalize().py
+│                       |                       ├── title().py
+│                       |                       ├── swapcase().py
+│                       |                       └── casefold().py
+│                       |
+|                       ├─────────── Searching and finding Methods/
+│                       |                       ├── find().py
+│                       |                       ├── rfind().py
+│                       |                       ├── index().py
+│                       |                       ├── rindex().py
+│                       |                       ├── count().py
+│                       |                       ├── startswith().py
+│                       |                       └── endswith().py
+│                       |
+|                       ├─────────── Removing & Replacing Methods/
+│                       |                       ├── strip().py
+│                       |                       ├── lstrip().py
+│                       |                       ├── rstrip().py
+│                       |                       └── replace().py
+│                       |
+|                       ├─────────── Splitting & Joining Methods/
+│                       |                       ├── split().py
+│                       |                       ├── rsplit().py
+│                       |                       ├── join().py
+│                       |                       ├── partition().py
+│                       |                       └── rpartition().py
+│                       |
+|                       ├─────────── Character Checking Methods/
+│                       |                       ├── isalnum().py
+│                       |                       ├── isalpha().py
+│                       |                       ├── isdigit().py
+│                       |                       ├── isupper().py
+│                       |                       ├── islower().py
+│                       |                       ├── isnumeric().py
+│                       |                       ├── isspace().py
+│                       |                       └── istitle().py
+│                       |
+|                       └──────────── Formatting Methods/
+│                                               ├── fstring().py
+│                                               └── format().py
 │
 ├── .gitignore
 └── README.md
