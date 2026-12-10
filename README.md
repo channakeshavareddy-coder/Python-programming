@@ -147,6 +147,12 @@ Python/
 |                       └─────────── String Slicing/
 │                                               └── slicing.py
 │
+|
+├── DataTypes/
+│      ├─────────── Single value Data types
+|      |                    ├── 
+|      |
+|      |
 ├── .gitignore
 └── README.md
 ```
