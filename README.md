@@ -150,9 +150,18 @@ Python/
 |
 ├── DataTypes/
 │      ├─────────── Single value Data types
-|      |                    ├── 
+|      |                    ├── bool.py
+|      |                    ├── int.py
+|      |                    ├── float.py
+|      |                    └── complex.py
 |      |
-|      |
+|      └─────────── Multi value Data types / Collections
+|                          ├── String
+|                          ├── List
+|                          ├── Tuple
+|                          ├── Set
+|                          └── Dictionary
+|      
 ├── .gitignore
 └── README.md
 ```
