@@ -144,7 +144,8 @@ Python/
 │                       |                       ├── fstring().py
 │                       |                       └── format().py
 │                       |
-|                       ├─────────── String Slicing/
+|                       └─────────── String Slicing/
+│                                               └── slicing.py
 │
 ├── .gitignore
 └── README.md
