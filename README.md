@@ -156,11 +156,11 @@ Python/
 |      |                    └── complex.py
 |      |
 |      └─────────── Multi value Data types / Collections
-|                          ├── String
-|                          ├── List
-|                          ├── Tuple
-|                          ├── Set
-|                          └── Dictionary
+|                          ├── str
+|                          ├── list
+|                          ├── tuple
+|                          ├── set
+|                          └── dict
 |
 ├── TypeCasting/
 │      ├── implicit.py
