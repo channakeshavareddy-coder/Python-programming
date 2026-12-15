@@ -183,6 +183,54 @@ Python/
 │      └─────────── Transfer Controled Statements/
 |                           ├── break.py
 |                           └── continue.py
+|
+├── Nested Collections/
+│      ├─────────── Dictionary of Dictionary/
+|      |                     ├── Nested_Dictionary1.py
+|      |                     ├── Nested_Dictionary2.py
+|      |                     ├── Nested_Dictionary3.py
+|      |                     └── Nested_Dictionary4.py
+│      ├─────────── Dictionary of List/
+|      |                     ├── Dictionary_of_List1.py
+|      |                     ├── Dictionary_of_List2.py
+|      |                     └── Dictionary_of_List3.py
+│      └─────────── List of List/
+|                            ├── List_of_List1.py
+|                            └── List_of_List2.py
+|
+├── Packing & Unpacking/
+│      ├── Implicit_Packing.py
+│      ├── Explicit_Packing.py
+│      ├── UnPacking.py
+│      └── Extended_UnPacking.py
+|
+├── Functions/
+│      |
+|      ├── function1.py
+|      ├── function2.py
+|      ├── functionType1.py
+|      ├── fun_With_Para_withou_return.py
+|      ├── fun_Without_Para_with_return.py
+|      ├── function_Aliasing.py
+|      ├── Higher_Order_Function.py
+|      ├── Nested_Function.py
+|      ├── Closure.py
+|      ├── Enclosing_Variable.py
+|      |
+│      ├─────────── Variables/
+|      |                     ├── GlobalVariable1.py
+|      |                     ├── GlobalVariable2.py
+|      |                     ├── Lv_Gv1.py
+|      |                     ├── Lv_Gv2.py
+|      |                     └── Local_variable1.py
+|      |
+│      └─────────── Argument_Types/
+|                            ├── Keyword_Arguments.py
+|                            ├── Order_of_All_Arguments.py
+|                            ├── Positional_Argument.py
+|                            ├── Variable_Length_Positional_Argument.py
+|                            └── Variable_Length_Keyword_Argument.py
+|
 ├── .gitignore
 └── README.md
 ```
