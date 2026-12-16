@@ -1,1 +1,0 @@
-print((lambda n : n % 2 == 0)(10))
