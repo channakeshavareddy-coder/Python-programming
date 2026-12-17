@@ -1,5 +1,5 @@
-def square(n): # call back
-    return n**2
+#def square(n): # call back
+#   return n**2
 def transform(fun, col):
     nl= []
     for i in col:
@@ -7,4 +7,4 @@ def transform(fun, col):
         nl.append(result)
     return nl
 l = [10,20,30,40]
-print(transform(square,l))
+print(transform(lambda n : n**2,l))
