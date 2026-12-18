@@ -1,4 +1,6 @@
-set = {10,20,90,30,40,50,60}
-common = {20,30,90}
-a = set.intersection()
-print(common)
+student = {'Name' : 'Channakeshavareddy G N',
+           'age': 22,
+           'ID': '25MCAR117',
+           'D.O.B': '09/09/2004',
+          }
+print(student.get('age','Hii'))
